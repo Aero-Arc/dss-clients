@@ -1,0 +1,3 @@
+[submodule "upstream/dss"]
+	path = upstream/dss
+	url = git@github.com:interuss/dss.git
