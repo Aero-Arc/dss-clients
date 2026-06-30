@@ -1,0 +1,10 @@
+package: scdv1
+output: gen/scdv1/client.gen.go
+generate:
+  models: true
+  client: true
+output-options:
+  client-type-name: DSSClient
+  response-type-suffix: ClientResponse
+  include-tags:
+    - dss

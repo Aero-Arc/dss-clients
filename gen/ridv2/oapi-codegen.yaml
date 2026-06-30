@@ -1,0 +1,9 @@
+package: ridv2
+output: gen/ridv2/client.gen.go
+generate:
+  models: true
+  client: true
+output-options:
+  response-type-suffix: ClientResponse
+  include-tags:
+    - dss
