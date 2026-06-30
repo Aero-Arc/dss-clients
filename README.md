@@ -130,7 +130,10 @@ make bump-latest
 ```
 
 `make bump-latest` updates `upstream/dss` to `origin/main`, refreshes nested
-submodules, regenerates clients, runs `go mod tidy`, and runs tests.
+submodules inside that DSS checkout, regenerates clients, runs `go mod tidy`,
+and runs tests. It intentionally avoids running the root `make submodules`
+after checking out the requested DSS ref because that would reset `upstream/dss`
+back to the commit currently recorded by this repository.
 
 To use a specific DSS tag or commit instead of `origin/main`, pass `DSS_REF`:
 
