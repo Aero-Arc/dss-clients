@@ -8,19 +8,48 @@ can be traced back to the exact DSS commit recorded by the submodule pointer.
 
 ## Packages
 
-The generated packages live under `gen/`:
+The hand-written implementation wrapper lives in `interuss`. Prefer this package
+in application code because it centralizes DSS base URL configuration and bearer
+token injection.
+
+The raw generated packages live under `interuss/gen/`:
 
 ```text
-gen/scdv1  Strategic coordination DSS API
-gen/ridv1  ASTM F3411-19 Remote ID DSS API
-gen/ridv2  ASTM F3411-22 Remote ID DSS API
-gen/auxv1  DSS auxiliary/configuration API
+interuss/gen/scdv1  Strategic coordination DSS API
+interuss/gen/ridv1  ASTM F3411-19 Remote ID DSS API
+interuss/gen/ridv2  ASTM F3411-22 Remote ID DSS API
+interuss/gen/auxv1  DSS auxiliary/configuration API
 ```
+
+## Usage
+
+For local InterUSS DSS development with dummy OAuth:
+
+```go
+client, err := interuss.NewClient(interuss.Config{
+	BaseURL: "http://localhost:8082",
+	TokenSource: interuss.DummyOAuthTokenSource{
+		TokenURL:         "http://localhost:8085/token",
+		Scope:            "utm.strategic_coordination",
+		IntendedAudience: "localhost",
+		Issuer:           "localhost",
+		Subject:          "check_scd",
+	},
+})
+if err != nil {
+	// handle error
+}
+
+response, err := client.SCDv1.GetSubscriptionWithResponse(ctx, subscriptionID)
+```
+
+For non-dummy OAuth, provide another `interuss.TokenSource` implementation, or
+use `interuss.StaticTokenSource` when the caller already has a bearer token.
 
 ## Regenerating
 
 Generated code should not be edited manually. Update the DSS submodule and/or
-`gen/*/oapi-codegen.yaml`, then regenerate.
+`interuss/gen/*/oapi-codegen.yaml`, then regenerate.
 
 Initialize submodules after cloning:
 
@@ -50,7 +79,7 @@ GOCACHE=/tmp/go-build-cache-dss-clients go test ./...
 
 ## Generator Config Notes
 
-Each package has its own `oapi-codegen` config in `gen/<package>/oapi-codegen.yaml`.
+Each package has its own `oapi-codegen` config in `interuss/gen/<package>/oapi-codegen.yaml`.
 The configs intentionally generate only:
 
 ```yaml
@@ -87,7 +116,7 @@ This keeps spec model names intact while naming generated client wrappers like
 ### SCD `Client` Collision
 
 The SCD spec contains an enum value named `Client`. `oapi-codegen` also uses
-`Client` as the default generated HTTP client type name, so `gen/scdv1` uses:
+`Client` as the default generated HTTP client type name, so `interuss/gen/scdv1` uses:
 
 ```yaml
 output-options:
@@ -101,7 +130,7 @@ but expect the underlying client type in that package to be `DSSClient`.
 
 The AUX spec causes `oapi-codegen` to emit an `AuthScopes` constant that depends
 on an `authContextKey` type. Client-only generation does not emit that private
-type, so `gen/auxv1/auth_context.go` provides it:
+type, so `interuss/gen/auxv1/auth_context.go` provides it:
 
 ```go
 package auxv1
