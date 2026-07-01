@@ -1,5 +1,5 @@
 package: ridv1
-output: gen/ridv1/client.gen.go
+output: interuss/gen/ridv1/client.gen.go
 generate:
   models: true
   client: true
