@@ -32,38 +32,46 @@ func NewClient(cfg Config) (*Client, error) {
 		baseURL = DefaultBaseURL
 	}
 
-	auxClient, err := auxv1.NewClientWithResponses(
-		baseURL,
-		auxv1.WithHTTPClient(cfg.HTTPClient),
+	auxOptions := []auxv1.ClientOption{
 		auxv1.WithRequestEditorFn(auxBearerToken(cfg.TokenSource)),
-	)
+	}
+	if cfg.HTTPClient != nil {
+		auxOptions = append(auxOptions, auxv1.WithHTTPClient(cfg.HTTPClient))
+	}
+	auxClient, err := auxv1.NewClientWithResponses(baseURL, auxOptions...)
 	if err != nil {
 		return nil, fmt.Errorf("create AUX v1 client: %w", err)
 	}
 
-	ridV1Client, err := ridv1.NewClientWithResponses(
-		baseURL,
-		ridv1.WithHTTPClient(cfg.HTTPClient),
+	ridV1Options := []ridv1.ClientOption{
 		ridv1.WithRequestEditorFn(ridV1BearerToken(cfg.TokenSource)),
-	)
+	}
+	if cfg.HTTPClient != nil {
+		ridV1Options = append(ridV1Options, ridv1.WithHTTPClient(cfg.HTTPClient))
+	}
+	ridV1Client, err := ridv1.NewClientWithResponses(baseURL, ridV1Options...)
 	if err != nil {
 		return nil, fmt.Errorf("create RID v1 client: %w", err)
 	}
 
-	ridV2Client, err := ridv2.NewClientWithResponses(
-		baseURL,
-		ridv2.WithHTTPClient(cfg.HTTPClient),
+	ridV2Options := []ridv2.ClientOption{
 		ridv2.WithRequestEditorFn(ridV2BearerToken(cfg.TokenSource)),
-	)
+	}
+	if cfg.HTTPClient != nil {
+		ridV2Options = append(ridV2Options, ridv2.WithHTTPClient(cfg.HTTPClient))
+	}
+	ridV2Client, err := ridv2.NewClientWithResponses(baseURL, ridV2Options...)
 	if err != nil {
 		return nil, fmt.Errorf("create RID v2 client: %w", err)
 	}
 
-	scdClient, err := scdv1.NewClientWithResponses(
-		baseURL,
-		scdv1.WithHTTPClient(cfg.HTTPClient),
+	scdOptions := []scdv1.ClientOption{
 		scdv1.WithRequestEditorFn(scdBearerToken(cfg.TokenSource)),
-	)
+	}
+	if cfg.HTTPClient != nil {
+		scdOptions = append(scdOptions, scdv1.WithHTTPClient(cfg.HTTPClient))
+	}
+	scdClient, err := scdv1.NewClientWithResponses(baseURL, scdOptions...)
 	if err != nil {
 		return nil, fmt.Errorf("create SCD v1 client: %w", err)
 	}
