@@ -4,6 +4,7 @@ import (
 	"context"
 	"fmt"
 	"net/http"
+	"strings"
 
 	"github.com/Aero-Arc/dss-clients/interuss/gen/auxv1"
 	"github.com/Aero-Arc/dss-clients/interuss/gen/ridv1"
@@ -24,6 +25,24 @@ type Client struct {
 	RIDv1 *ridv1.ClientWithResponses
 	RIDv2 *ridv2.ClientWithResponses
 	SCDv1 *scdv1.ClientWithResponses
+
+	tokenSource TokenSource
+	httpClient  *http.Client
+}
+
+// SCDResponseError describes a non-success response from an SCD endpoint.
+type SCDResponseError struct {
+	StatusCode int
+	Status     string
+	Body       []byte
+}
+
+func (e *SCDResponseError) Error() string {
+	message := strings.TrimSpace(string(e.Body))
+	if message == "" {
+		return fmt.Sprintf("SCD request returned %s", e.Status)
+	}
+	return fmt.Sprintf("SCD request returned %s: %s", e.Status, message)
 }
 
 func NewClient(cfg Config) (*Client, error) {
@@ -77,11 +96,68 @@ func NewClient(cfg Config) (*Client, error) {
 	}
 
 	return &Client{
-		AUXv1: auxClient,
-		RIDv1: ridV1Client,
-		RIDv2: ridV2Client,
-		SCDv1: scdClient,
+		AUXv1:       auxClient,
+		RIDv1:       ridV1Client,
+		RIDv2:       ridV2Client,
+		SCDv1:       scdClient,
+		tokenSource: cfg.TokenSource,
+		httpClient:  cfg.HTTPClient,
 	}, nil
+}
+
+// NewSCDPeer returns an SCD client targeting a peer USS. Use the
+// OperationalIntentReference USS base URL returned by the DSS as baseURL.
+func (c *Client) NewSCDPeer(baseURL string) (*scdv1.ClientWithResponses, error) {
+	options := []scdv1.ClientOption{
+		scdv1.WithRequestEditorFn(scdBearerToken(c.tokenSource)),
+	}
+	if c.httpClient != nil {
+		options = append(options, scdv1.WithHTTPClient(c.httpClient))
+	}
+
+	peer, err := scdv1.NewClientWithResponses(baseURL, options...)
+	if err != nil {
+		return nil, fmt.Errorf("create SCD peer client: %w", err)
+	}
+	return peer, nil
+}
+
+// GetOperationalIntent retrieves the full operational intent, including its
+// volumes, from the peer USS identified by a DSS operational intent reference.
+func (c *Client) GetOperationalIntent(
+	ctx context.Context,
+	reference scdv1.OperationalIntentReference,
+) (*scdv1.OperationalIntent, error) {
+	baseURL, err := reference.UssBaseUrl.AsUssBaseURL()
+	if err != nil {
+		return nil, fmt.Errorf("read operational intent USS base URL: %w", err)
+	}
+
+	peer, err := c.NewSCDPeer(baseURL)
+	if err != nil {
+		return nil, err
+	}
+
+	response, err := peer.GetOperationalIntentDetailsWithResponse(
+		ctx,
+		reference.Id,
+		&scdv1.GetOperationalIntentDetailsParams{Version: &reference.Version},
+	)
+	if err != nil {
+		return nil, fmt.Errorf("get operational intent details: %w", err)
+	}
+	if response.StatusCode() != http.StatusOK {
+		return nil, &SCDResponseError{
+			StatusCode: response.StatusCode(),
+			Status:     response.Status(),
+			Body:       response.Body,
+		}
+	}
+	if response.JSON200 == nil {
+		return nil, fmt.Errorf("get operational intent details: response was 200 but had no JSON body")
+	}
+
+	return &response.JSON200.OperationalIntent, nil
 }
 
 func setBearerToken(ctx context.Context, req *http.Request, source TokenSource) error {

@@ -52,6 +52,114 @@ func (e AltitudeUnits) Valid() bool {
 	}
 }
 
+// Defines values for CodeAuthorityRole.
+const (
+	AUTHORIZATION CodeAuthorityRole = "AUTHORIZATION"
+	INFORMATION   CodeAuthorityRole = "INFORMATION"
+	NOTIFICATION  CodeAuthorityRole = "NOTIFICATION"
+)
+
+// Valid indicates whether the value is a known member of the CodeAuthorityRole enum.
+func (e CodeAuthorityRole) Valid() bool {
+	switch e {
+	case AUTHORIZATION:
+		return true
+	case INFORMATION:
+		return true
+	case NOTIFICATION:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CodeYesNoType.
+const (
+	NO  CodeYesNoType = "NO"
+	YES CodeYesNoType = "YES"
+)
+
+// Valid indicates whether the value is a known member of the CodeYesNoType enum.
+func (e CodeYesNoType) Valid() bool {
+	switch e {
+	case NO:
+		return true
+	case YES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CodeZoneReasonType.
+const (
+	AIRTRAFFIC       CodeZoneReasonType = "AIR_TRAFFIC"
+	EMERGENCY        CodeZoneReasonType = "EMERGENCY"
+	FOREIGNTERRITORY CodeZoneReasonType = "FOREIGN_TERRITORY"
+	NATURE           CodeZoneReasonType = "NATURE"
+	NOISE            CodeZoneReasonType = "NOISE"
+	OTHER            CodeZoneReasonType = "OTHER"
+	POPULATION       CodeZoneReasonType = "POPULATION"
+	PRIVACY          CodeZoneReasonType = "PRIVACY"
+	SENSITIVE        CodeZoneReasonType = "SENSITIVE"
+)
+
+// Valid indicates whether the value is a known member of the CodeZoneReasonType enum.
+func (e CodeZoneReasonType) Valid() bool {
+	switch e {
+	case AIRTRAFFIC:
+		return true
+	case EMERGENCY:
+		return true
+	case FOREIGNTERRITORY:
+		return true
+	case NATURE:
+		return true
+	case NOISE:
+		return true
+	case OTHER:
+		return true
+	case POPULATION:
+		return true
+	case PRIVACY:
+		return true
+	case SENSITIVE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CodeZoneType.
+const (
+	COMMON           CodeZoneType = "COMMON"
+	CONDITIONAL      CodeZoneType = "CONDITIONAL"
+	CUSTOMIZED       CodeZoneType = "CUSTOMIZED"
+	NORESTRICTION    CodeZoneType = "NO_RESTRICTION"
+	PROHIBITED       CodeZoneType = "PROHIBITED"
+	REQAUTHORISATION CodeZoneType = "REQ_AUTHORISATION"
+)
+
+// Valid indicates whether the value is a known member of the CodeZoneType enum.
+func (e CodeZoneType) Valid() bool {
+	switch e {
+	case COMMON:
+		return true
+	case CONDITIONAL:
+		return true
+	case CUSTOMIZED:
+		return true
+	case NORESTRICTION:
+		return true
+	case PROHIBITED:
+		return true
+	case REQAUTHORISATION:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ExchangeRecordRecorderRole.
 const (
 	Client ExchangeRecordRecorderRole = "Client"
@@ -88,6 +196,96 @@ func (e OperationalIntentState) Valid() bool {
 	case Contingent:
 		return true
 	case Nonconforming:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PositionAccuracyHorizontal.
+const (
+	HA005NM    PositionAccuracyHorizontal = "HA005NM"
+	HA01NM     PositionAccuracyHorizontal = "HA01NM"
+	HA03NM     PositionAccuracyHorizontal = "HA03NM"
+	HA05NM     PositionAccuracyHorizontal = "HA05NM"
+	HA10NM     PositionAccuracyHorizontal = "HA10NM"
+	HA10NMPlus PositionAccuracyHorizontal = "HA10NMPlus"
+	HA10m      PositionAccuracyHorizontal = "HA10m"
+	HA1NM      PositionAccuracyHorizontal = "HA1NM"
+	HA1m       PositionAccuracyHorizontal = "HA1m"
+	HA2NM      PositionAccuracyHorizontal = "HA2NM"
+	HA30m      PositionAccuracyHorizontal = "HA30m"
+	HA3m       PositionAccuracyHorizontal = "HA3m"
+	HA4NM      PositionAccuracyHorizontal = "HA4NM"
+	HAUnknown  PositionAccuracyHorizontal = "HAUnknown"
+)
+
+// Valid indicates whether the value is a known member of the PositionAccuracyHorizontal enum.
+func (e PositionAccuracyHorizontal) Valid() bool {
+	switch e {
+	case HA005NM:
+		return true
+	case HA01NM:
+		return true
+	case HA03NM:
+		return true
+	case HA05NM:
+		return true
+	case HA10NM:
+		return true
+	case HA10NMPlus:
+		return true
+	case HA10m:
+		return true
+	case HA1NM:
+		return true
+	case HA1m:
+		return true
+	case HA2NM:
+		return true
+	case HA30m:
+		return true
+	case HA3m:
+		return true
+	case HA4NM:
+		return true
+	case HAUnknown:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PositionAccuracyVertical.
+const (
+	VA10m      PositionAccuracyVertical = "VA10m"
+	VA150m     PositionAccuracyVertical = "VA150m"
+	VA150mPlus PositionAccuracyVertical = "VA150mPlus"
+	VA1m       PositionAccuracyVertical = "VA1m"
+	VA25m      PositionAccuracyVertical = "VA25m"
+	VA3m       PositionAccuracyVertical = "VA3m"
+	VA45m      PositionAccuracyVertical = "VA45m"
+	VAUnknown  PositionAccuracyVertical = "VAUnknown"
+)
+
+// Valid indicates whether the value is a known member of the PositionAccuracyVertical enum.
+func (e PositionAccuracyVertical) Valid() bool {
+	switch e {
+	case VA10m:
+		return true
+	case VA150m:
+		return true
+	case VA150mPlus:
+		return true
+	case VA1m:
+		return true
+	case VA25m:
+		return true
+	case VA3m:
+		return true
+	case VA45m:
+		return true
+	case VAUnknown:
 		return true
 	default:
 		return false
@@ -145,6 +343,21 @@ func (e UssAvailabilityState) Valid() bool {
 	}
 }
 
+// Defines values for VelocityUnitsSpeed.
+const (
+	MetersPerSecond VelocityUnitsSpeed = "MetersPerSecond"
+)
+
+// Valid indicates whether the value is a known member of the VelocityUnitsSpeed enum.
+func (e VelocityUnitsSpeed) Valid() bool {
+	switch e {
+	case MetersPerSecond:
+		return true
+	default:
+		return false
+	}
+}
+
 // AirspaceConflictResponse Data provided when an airspace conflict was encountered.
 type AirspaceConflictResponse struct {
 	// Message Human-readable message indicating what error occurred and/or why.
@@ -175,6 +388,77 @@ type AltitudeReference string
 // AltitudeUnits The reference quantities used to express the value of altitude. See FIXM 4.2. Currently, UTM only allows meters with no immediate plans to allow other options.
 type AltitudeUnits string
 
+// Authority A relevant authority that is in charge for authorising, being notified or providing information for UAS operations in the UAS zone.
+// Rule: >-
+//
+//	at least one of the following shall be specified - siteURL, email,
+//
+// phone.
+type Authority struct {
+	// ContactName The name or role of a specific person that needs to be contacted within the organisation
+	ContactName *Authority_ContactName `json:"contact_name,omitempty"`
+
+	// Email The e-mail address by which the organisation may be contacted.
+	// Note: in the data coding format, this might be further constrained in order to ensure a valid e-mail format.
+	Email *Authority_Email `json:"email,omitempty"`
+
+	// IntervalBefore The minimal time interval required between notification or authorization request and starting to operate in the zone, in the format PnnDTnnHnnM (ISO 8601).
+	IntervalBefore *string `json:"interval_before,omitempty"`
+
+	// Name The official name of a public or private authority
+	Name *Authority_Name `json:"name,omitempty"`
+
+	// Phone A phone number at which the organisation may be contacted
+	Phone *Authority_Phone `json:"phone,omitempty"`
+
+	// Purpose The role of the Authority in relation with the zone.
+	Purpose *Authority_Purpose `json:"purpose,omitempty"`
+
+	// Service The name of a specific department or service within the organisation
+	Service *Authority_Service `json:"service,omitempty"`
+
+	// SiteUrl The URL of the public internet site through which the organisation may be contacted
+	// Note: in the data coding format, this might be further constrained in order to ensure a valid URL format.
+	SiteUrl *Authority_SiteUrl `json:"site_url,omitempty"`
+}
+
+// Authority_ContactName The name or role of a specific person that needs to be contacted within the organisation
+type Authority_ContactName struct {
+	union json.RawMessage
+}
+
+// Authority_Email The e-mail address by which the organisation may be contacted.
+// Note: in the data coding format, this might be further constrained in order to ensure a valid e-mail format.
+type Authority_Email struct {
+	union json.RawMessage
+}
+
+// Authority_Name The official name of a public or private authority
+type Authority_Name struct {
+	union json.RawMessage
+}
+
+// Authority_Phone A phone number at which the organisation may be contacted
+type Authority_Phone struct {
+	union json.RawMessage
+}
+
+// Authority_Purpose The role of the Authority in relation with the zone.
+type Authority_Purpose struct {
+	union json.RawMessage
+}
+
+// Authority_Service The name of a specific department or service within the organisation
+type Authority_Service struct {
+	union json.RawMessage
+}
+
+// Authority_SiteUrl The URL of the public internet site through which the organisation may be contacted
+// Note: in the data coding format, this might be further constrained in order to ensure a valid URL format.
+type Authority_SiteUrl struct {
+	union json.RawMessage
+}
+
 // ChangeConstraintReferenceResponse Response to a request to create, update, or delete a ConstraintReference. in the DSS.
 type ChangeConstraintReferenceResponse struct {
 	// ConstraintReference A ConstraintReference (area in which a constraint is present, along with other high-level information, but no details).  The DSS reports only these references and clients must exchange details and additional information peer-to-peer.
@@ -198,6 +482,106 @@ type Circle struct {
 	// Center Point on the earth's surface.
 	Center *LatLngPoint `json:"center,omitempty"`
 	Radius *Radius      `json:"radius,omitempty"`
+}
+
+// CodeAuthorityRole A coded list of values indicating the role that an authority has in relation with the UAS zone.
+type CodeAuthorityRole string
+
+// CodeCountryISOType A 3 letter identifier of a country or territory using the ISO 3166-1 alpha-3 standard.
+// NOTE: >-
+//
+//	The ISO 3-letter country codes come with the following advantages:
+//	   - allow to distinguish between remote territories and mainland
+//	   - are unique, unlike the ICAO Country codes where the same State
+//	     could have two or more codes
+//	   - are also used in military standards, such as NATO STANAG 1059
+//	     INT, which come with well document additions that might be also
+//	     useful for UAS areas.
+type CodeCountryISOType = string
+
+// CodeRestrictionType An indication if flying in the zone is conditional, forbidden or unrestricted.
+type CodeRestrictionType = string
+
+// CodeUSpaceClassType A coded identifier for a category or class of the zone applying a "USpace concept".
+// NOTE: >-
+//
+//	In the current model version, there is no specific list of values.
+//
+// For example, the “X”, “Y”, “Z” types of zones as per SESAR JU Corus project on USpace concept of operation could be used in a future version. Until a precise list of values is defined, this data type will be considered as string of characters of maximum 100 characters.
+type CodeUSpaceClassType = string
+
+// CodeYesNoType A coded value that indicates a choice between a positive (yes) or a negative (no) applicability.
+type CodeYesNoType string
+
+// CodeZoneIdentifierType a string of maximum 7 characters that uniquely identifies the area within a geographical scope.
+// NOTE (1): This shall not include the country identifier, which is a separate attribute of the UAS Zone.
+// NOTE (2): The length of this data type is limited to 7 characters for compatibility with ARINC 424 and AIXM, where an airspace designator may have maximum 10 characters. The 10 characters are the result of concatenating the UAS Zone attributes for country and identifier.
+type CodeZoneIdentifierType = string
+
+// CodeZoneReasonType A coded indication of a reason that justifies the existence of an UAS Zone
+type CodeZoneReasonType string
+
+// CodeZoneType A coded list of values which allows indicating that the definition of a UAS Zone is specifically customised for a particular UAS or operator.
+type CodeZoneType string
+
+// ConditionExpressionType A coded expression that provides information about what is authorised / forbidden in a zone that has conditional access.
+// By difference with the “Message” field per zone, this coded expression is made to be interopreted by the UAS while the “Message” is to interpreted by the remote pilot.
+// NOTE: the maximum field length is 10 000 characters.
+// ---------------------- Condition definition language ---------------- • A list of relevant characteristics (CHARTYPE) has first to be established per state, and their finite list of acceptable values (CHARVAL)
+// • Each chartype and charval fields are defined by a limited set of characters
+// • A public document shall give the definitions of each, and provide the reference to legal or technical characteristics implied
+// • The Geozone editor per state can use these characteristics, with the dedicated condition language defined below, to define exact conditions per zone
+// • Each UAS Geofencing function shall be loaded with the corresponding chararacteristic status of the UAS for the intended flight, so as to be able to apply the conditions , either to generate alerts or to limit the flight
+// • If the value of a given characteristic of the condition equation is not defined in the UAS, the UAS Geofencing function should inform the pilot in Geoawareness alerting or consider that the zone is forbidden, by default in automatic Geofencing.
+// A conditional expression shall be of the following type:
+// • The UAS is PERMITTED XOR PROHIBITED (exclusive choice) to fly in this zone at this time IF (Characteristic1) CHARTYPE1 = (Value1) CHARVAL1 AND
+// CHARTYPE 2 = CHARVAL 2 AND ... AND End IF
+// OR (...)
+// ...
+// End OR
+// • Only the fields in bold need to be edited in the character string, separated by”/”. Others are implicit.
+// Examples of CHARTYPE and CHARVALUE:
+// • CHARTYPE: operator type; Acceptable CHARVAL values: Military/Police/Firefighting
+// • CHARTYPE: Operator ID (registration number); Acceptable CHARVAL values: as per registration format
+// • CHARTYPE: Operation type: A1 as per EASA Open Types or S1 (National standard Scenario 1), STS01 (EASA Specific standard scenario) or ...
+// • CHARTYPE: UTM operation type: Planned/Unplanned,
+// • CHARTYPE: passengers on board: yes /no Note that it is possible in each national catalog of chartype and charval items, to define complex categories of operation/drone /equipment. Example: In nation A, we may have a type “drone level” with values Low, Medium, High. Each level corresponds to a defined set of required UAS performance/operation features/ operator qualification etc. This avoids to code a complex combination in the geozone database. This conditional expression can also be used to code a prohibition of image capture in a zone.
+// Example: PERMITTED/IMAGE CAPTURE=NO/NOISE
+//
+//	CLASS=A/OR/OPERATOR=POLICE
+//
+// Meaning: >-
+//
+//	the fight is permitted in this zone at that time if No image is
+//
+// captured (removed or deactivated) and if noise class = class A (following a known classification) or if the UAS operator is the Police
+type ConditionExpressionType = string
+
+// Constraint Full specification of a UTM constraint.
+type Constraint struct {
+	// Details Details of a UTM constraint. Note that this data is not stored in the DSS; only with the clients.
+	Details ConstraintDetails `json:"details"`
+
+	// Reference A ConstraintReference (area in which a constraint is present, along with other high-level information, but no details).  The DSS reports only these references and clients must exchange details and additional information peer-to-peer.
+	Reference ConstraintReference `json:"reference"`
+}
+
+// ConstraintDetails Details of a UTM constraint. Note that this data is not stored in the DSS; only with the clients.
+type ConstraintDetails struct {
+	// Geozone If this constraint is an ED-269 compliant geo zone, the details about that geo zone.
+	Geozone *ConstraintDetails_Geozone `json:"geozone,omitempty"`
+
+	// Type Type of airspace feature this constraint represents.
+	Type *string `json:"type,omitempty"`
+
+	// Volumes Volumes that wholly contain the constraint while being as small as practical.
+	// The end time may not be in the past.
+	Volumes []Volume4D `json:"volumes"`
+}
+
+// ConstraintDetails_Geozone If this constraint is an ED-269 compliant geo zone, the details about that geo zone.
+type ConstraintDetails_Geozone struct {
+	union json.RawMessage
 }
 
 // ConstraintReference A ConstraintReference (area in which a constraint is present, along with other high-level information, but no details).  The DSS reports only these references and clients must exchange details and additional information peer-to-peer.
@@ -320,16 +704,141 @@ type ExchangeRecord_ResponseTime struct {
 	union json.RawMessage
 }
 
+// GeoZone An airspace of defined dimensions, above the land areas or territorial waters of a State, within which a particular restriction or condition for UAS flights applies.
+type GeoZone struct {
+	// AdditionalProperties Indicates that exemptions from the national or European regulations are allowed in the UAS Zone, that will be detailed via the "message" property.
+	AdditionalProperties *map[string]interface{} `json:"additional_properties,omitempty"`
+
+	// Country The State that has the authority to declare the zone.
+	// Note - There will be no Zone belonging to two States. Not necessary to code the information that two zones are "in neighboring States" or "related".
+	Country GeoZone_Country `json:"country"`
+
+	// Identifier A string of characters that uniquely identifies the UAS Zone within the State/Territory identified by the country attribute.
+	// Note - The UAS Zone is uniquely identified worldwide by the combination of the country and the identifier attributes
+	Identifier GeoZone_Identifier `json:"identifier"`
+
+	// Message A message to be displayed to the user of the zone, typically on the RPS for the Remote Pilot, to make him/her aware about specific information associated with the zone (typically when it is not only a restriction to fly in the zone, thus not only an alert or an automatic limitation, for example : “image capture prohibited in this zone”, “frequent strong winds in this zone”, “no landing or take-off in this zone”). This message is also used to indicate exemptions from regulation in a zone (see below). Several information can be grouped in a message, separated by a “/”.
+	Message *GeoZone_Message `json:"message,omitempty"`
+
+	// Name A free text name by which the zone may be known by the public or by the UAS community.
+	Name *GeoZone_Name `json:"name,omitempty"`
+
+	// OtherReasonInfo A free text description of the reason that led to the establishment of the zone, when not covered by a pre-defined coded value.
+	OtherReasonInfo *string `json:"other_reason_info,omitempty"`
+
+	// Reason A coded indication for the reason that led to the establishment of the zone.
+	Reason *[]CodeZoneReasonType `json:"reason,omitempty"`
+
+	// Region Where applicable, identifies a region inside a State where the UAS Zone is located.
+	// Note 1) identified with a digit between 0-65535 (16 bit), corresponding to a list of regions pre-defined for each State.
+	// Note 2) this attribute is intended to facilitate extracting sub-sets of data, for specific regions
+	Region *int32 `json:"region,omitempty"`
+
+	// RegulationExemption This is an extension point. It allows adding additional attributes of national interest through this element.
+	RegulationExemption *GeoZone_RegulationExemption `json:"regulation_exemption,omitempty"`
+
+	// Restriction An indication if flying in the zone is conditional, forbidden or unrestricted.
+	Restriction GeoZone_Restriction `json:"restriction"`
+
+	// RestrictionConditions An indication of the conditions under which the zone can be used
+	RestrictionConditions *[]ConditionExpressionType `json:"restriction_conditions,omitempty"`
+
+	// Type An indication whether the Zone is provided with its common definition or with a customised definition, for a particular user.
+	Type GeoZone_Type `json:"type"`
+
+	// USpaceClass A code that identifies the category or class of the zone applying a "USpace concept".
+	// Note: Two (draft) classifications exist, one from Eurocontrol and one from CORUS. Therefore, two instances of this attribute are expected, one from each sub-list. This might be later replaced with separate attributes and separate lists of values.
+	USpaceClass   *GeoZone_USpaceClass `json:"u_space_class,omitempty"`
+	ZoneAuthority []Authority          `json:"zone_authority"`
+}
+
+// GeoZone_Country The State that has the authority to declare the zone.
+// Note - There will be no Zone belonging to two States. Not necessary to code the information that two zones are "in neighboring States" or "related".
+type GeoZone_Country struct {
+	union json.RawMessage
+}
+
+// GeoZone_Identifier A string of characters that uniquely identifies the UAS Zone within the State/Territory identified by the country attribute.
+// Note - The UAS Zone is uniquely identified worldwide by the combination of the country and the identifier attributes
+type GeoZone_Identifier struct {
+	union json.RawMessage
+}
+
+// GeoZone_Message A message to be displayed to the user of the zone, typically on the RPS for the Remote Pilot, to make him/her aware about specific information associated with the zone (typically when it is not only a restriction to fly in the zone, thus not only an alert or an automatic limitation, for example : “image capture prohibited in this zone”, “frequent strong winds in this zone”, “no landing or take-off in this zone”). This message is also used to indicate exemptions from regulation in a zone (see below). Several information can be grouped in a message, separated by a “/”.
+type GeoZone_Message struct {
+	union json.RawMessage
+}
+
+// GeoZone_Name A free text name by which the zone may be known by the public or by the UAS community.
+type GeoZone_Name struct {
+	union json.RawMessage
+}
+
+// GeoZone_RegulationExemption This is an extension point. It allows adding additional attributes of national interest through this element.
+type GeoZone_RegulationExemption struct {
+	union json.RawMessage
+}
+
+// GeoZone_Restriction An indication if flying in the zone is conditional, forbidden or unrestricted.
+type GeoZone_Restriction struct {
+	union json.RawMessage
+}
+
+// GeoZone_Type An indication whether the Zone is provided with its common definition or with a customised definition, for a particular user.
+type GeoZone_Type struct {
+	union json.RawMessage
+}
+
+// GeoZone_USpaceClass A code that identifies the category or class of the zone applying a "USpace concept".
+// Note: Two (draft) classifications exist, one from Eurocontrol and one from CORUS. Therefore, two instances of this attribute are expected, one from each sub-list. This might be later replaced with separate attributes and separate lists of values.
+type GeoZone_USpaceClass struct {
+	union json.RawMessage
+}
+
+// GetConstraintDetailsResponse Response to peer request for the details of operational intent with the given ID.
+type GetConstraintDetailsResponse struct {
+	// Constraint Full specification of a UTM constraint.
+	Constraint Constraint `json:"constraint"`
+}
+
 // GetConstraintReferenceResponse Response to DSS request for the ConstraintReference with the given ID.
 type GetConstraintReferenceResponse struct {
 	// ConstraintReference A ConstraintReference (area in which a constraint is present, along with other high-level information, but no details).  The DSS reports only these references and clients must exchange details and additional information peer-to-peer.
 	ConstraintReference ConstraintReference `json:"constraint_reference"`
 }
 
+// GetOperationalIntentDetailsResponse Response to peer request for the details of operational intent with the given ID.
+type GetOperationalIntentDetailsResponse struct {
+	// OperationalIntent Full description of a UTM operational intent.
+	OperationalIntent OperationalIntent `json:"operational_intent"`
+}
+
 // GetOperationalIntentReferenceResponse Response to DSS request for the OperationalIntentReference with the given ID.
 type GetOperationalIntentReferenceResponse struct {
 	// OperationalIntentReference The high-level information of a planned or active operational intent with the URL of a USS to query for details.  Note: 'ovn' is returned ONLY to the USS that created the operational intent but NEVER to other USS instances.
 	OperationalIntentReference OperationalIntentReference `json:"operational_intent_reference"`
+}
+
+// GetOperationalIntentTelemetryResponse Response to a peer request for telemetry of an off-nominal operational intent.
+type GetOperationalIntentTelemetryResponse struct {
+	// NextTelemetryOpportunity The next telemetry similar to this telemetry is not expected to be available until at or after this time, so the polling USS should generally not poll the endpoint providing this response data again until at or after that time.  If this field is omitted, then there is no current expectation of new telemetry becoming available.
+	NextTelemetryOpportunity *GetOperationalIntentTelemetryResponse_NextTelemetryOpportunity `json:"next_telemetry_opportunity,omitempty"`
+
+	// OperationalIntentId ID of the operational intent which the vehicle reporting telemetry is flying.
+	OperationalIntentId GetOperationalIntentTelemetryResponse_OperationalIntentId `json:"operational_intent_id"`
+
+	// Telemetry Vehicle position, altitude, and velocity.
+	Telemetry *VehicleTelemetry `json:"telemetry,omitempty"`
+}
+
+// GetOperationalIntentTelemetryResponse_NextTelemetryOpportunity The next telemetry similar to this telemetry is not expected to be available until at or after this time, so the polling USS should generally not poll the endpoint providing this response data again until at or after that time.  If this field is omitted, then there is no current expectation of new telemetry becoming available.
+type GetOperationalIntentTelemetryResponse_NextTelemetryOpportunity struct {
+	union json.RawMessage
+}
+
+// GetOperationalIntentTelemetryResponse_OperationalIntentId ID of the operational intent which the vehicle reporting telemetry is flying.
+type GetOperationalIntentTelemetryResponse_OperationalIntentId struct {
+	union json.RawMessage
 }
 
 // GetSubscriptionResponse Response to DSS request for the subscription with the given id.
@@ -369,6 +878,33 @@ type Latitude = float64
 
 // Longitude Degrees of longitude east of the Prime Meridian, with reference to the WGS84 ellipsoid.
 type Longitude = float64
+
+// OperationalIntent Full description of a UTM operational intent.
+type OperationalIntent struct {
+	// Details Details of a UTM operational intent. Note that this data is not stored in the DSS; only with the clients.
+	Details OperationalIntentDetails `json:"details"`
+
+	// Reference The high-level information of a planned or active operational intent with the URL of a USS to query for details.  Note: 'ovn' is returned ONLY to the USS that created the operational intent but NEVER to other USS instances.
+	Reference OperationalIntentReference `json:"reference"`
+}
+
+// OperationalIntentDetails Details of a UTM operational intent. Note that this data is not stored in the DSS; only with the clients.
+type OperationalIntentDetails struct {
+	// OffNominalVolumes Volumes that contain the anticipated area of non-conformance while the aircraft is in the Nonconforming or Contingent states.
+	// Start and end times, as well as lower and upper altitudes, are required for each volume. The end time may not be in the past.
+	// Required with at least one item when the operational intent is Nonconforming or Contingent.
+	// May not contain any items when the operational intent is Accepted or Activated.
+	OffNominalVolumes *[]Volume4D `json:"off_nominal_volumes,omitempty"`
+
+	// Priority Ordinal priority of the operational intent, as defined by the regulator.  Operational intents with lesser values are lower priority than all operational intents with greater values.  A lower-priority operational intent may not create a conflict with a higher-priority operational intent.  A higher-priority operational intent may create a conflict with a lower-priority operational intent.  The regulator specifies whether an operational intent may create a conflict with other operational intents of the same priority.
+	Priority *Priority `json:"priority,omitempty"`
+
+	// Volumes Volumes that wholly contain the operational intent while being as small as practical.
+	// Start and end times, as well as lower and upper altitudes, are required for each volume. The end time may not be in the past.
+	// Required with at least one item when the operational intent is Accepted, Activated, or Nonconforming.
+	// May not contain any items when the operational intent is Contingent.
+	Volumes *[]Volume4D `json:"volumes,omitempty"`
+}
 
 // OperationalIntentReference The high-level information of a planned or active operational intent with the URL of a USS to query for details.  Note: 'ovn' is returned ONLY to the USS that created the operational intent but NEVER to other USS instances.
 type OperationalIntentReference struct {
@@ -456,6 +992,56 @@ type Polygon struct {
 	Vertices []LatLngPoint `json:"vertices"`
 }
 
+// Position Location of the vehicle (UAS) as reported for UTM. Note: 'accuracy' values are required when extrapolated field is true.
+type Position struct {
+	// AccuracyH Horizontal error that is likely to be present in this reported position. This is the NACp enumeration from ADS-B, plus 1m for a more complete range for UAS.
+	AccuracyH *PositionAccuracyHorizontal `json:"accuracy_h,omitempty"`
+
+	// AccuracyV Vertical error that is likely to be present in this reported position. This is the GVA enumeration from ADS-B, plus some finer values for UAS.
+	AccuracyV *PositionAccuracyVertical `json:"accuracy_v,omitempty"`
+	Altitude  *Altitude                 `json:"altitude,omitempty"`
+
+	// Extrapolated True if this position was generated primarily by computation rather than primarily from a direct instrument measurement.
+	Extrapolated *bool `json:"extrapolated,omitempty"`
+
+	// Latitude Degrees of latitude north of the equator, with reference to the WGS84 ellipsoid.
+	Latitude *Latitude `json:"latitude,omitempty"`
+
+	// Longitude Degrees of longitude east of the Prime Meridian, with reference to the WGS84 ellipsoid.
+	Longitude *Longitude `json:"longitude,omitempty"`
+}
+
+// PositionAccuracyHorizontal Horizontal error that is likely to be present in this reported position. This is the NACp enumeration from ADS-B, plus 1m for a more complete range for UAS.
+type PositionAccuracyHorizontal string
+
+// PositionAccuracyVertical Vertical error that is likely to be present in this reported position. This is the GVA enumeration from ADS-B, plus some finer values for UAS.
+type PositionAccuracyVertical string
+
+// Priority Ordinal priority of the operational intent, as defined by the regulator.  Operational intents with lesser values are lower priority than all operational intents with greater values.  A lower-priority operational intent may not create a conflict with a higher-priority operational intent.  A higher-priority operational intent may create a conflict with a lower-priority operational intent.  The regulator specifies whether an operational intent may create a conflict with other operational intents of the same priority.
+type Priority = int
+
+// PutConstraintDetailsParameters Parameters of a message informing of new full information for a constraint.  Pushed (by a client, not the DSS) directly to clients with subscriptions when another client makes a change to airspace within a cell with a subscription.
+type PutConstraintDetailsParameters struct {
+	// Constraint Full information about the constraint that has changed.  If this field is omitted, the constraint was deleted.  The `ovn` field in the nested `reference` must be populated.
+	Constraint *PutConstraintDetailsParameters_Constraint `json:"constraint,omitempty"`
+
+	// ConstraintId ID of constraint that has changed.
+	ConstraintId PutConstraintDetailsParameters_ConstraintId `json:"constraint_id"`
+
+	// Subscriptions Subscription(s) prompting this notification.
+	Subscriptions []SubscriptionState `json:"subscriptions"`
+}
+
+// PutConstraintDetailsParameters_Constraint Full information about the constraint that has changed.  If this field is omitted, the constraint was deleted.  The `ovn` field in the nested `reference` must be populated.
+type PutConstraintDetailsParameters_Constraint struct {
+	union json.RawMessage
+}
+
+// PutConstraintDetailsParameters_ConstraintId ID of constraint that has changed.
+type PutConstraintDetailsParameters_ConstraintId struct {
+	union json.RawMessage
+}
+
 // PutConstraintReferenceParameters Parameters for a request to create/update a ConstraintReference in the DSS.
 type PutConstraintReferenceParameters struct {
 	// Extents Spacetime extents that bound this constraint.
@@ -465,6 +1051,28 @@ type PutConstraintReferenceParameters struct {
 
 	// UssBaseUrl The base URL of a USS implementation that implements the parts of the USS-USS API necessary for providing the details of this constraint.
 	UssBaseUrl ConstraintUssBaseURL `json:"uss_base_url"`
+}
+
+// PutOperationalIntentDetailsParameters Parameters of a message informing of detailed information for a peer operational intent. Pushed (by a client, not the DSS) directly to clients with subscriptions when another client makes a change to airspace within a cell with a subscription.
+type PutOperationalIntentDetailsParameters struct {
+	// OperationalIntent Full information about the operational intent that has changed.  If this field is omitted, the operational intent was deleted.  The `ovn` field in the nested `reference` must be populated.
+	OperationalIntent *PutOperationalIntentDetailsParameters_OperationalIntent `json:"operational_intent,omitempty"`
+
+	// OperationalIntentId ID of operational intent that has changed.
+	OperationalIntentId PutOperationalIntentDetailsParameters_OperationalIntentId `json:"operational_intent_id"`
+
+	// Subscriptions Subscription(s) prompting this notification.
+	Subscriptions []SubscriptionState `json:"subscriptions"`
+}
+
+// PutOperationalIntentDetailsParameters_OperationalIntent Full information about the operational intent that has changed.  If this field is omitted, the operational intent was deleted.  The `ovn` field in the nested `reference` must be populated.
+type PutOperationalIntentDetailsParameters_OperationalIntent struct {
+	union json.RawMessage
+}
+
+// PutOperationalIntentDetailsParameters_OperationalIntentId ID of operational intent that has changed.
+type PutOperationalIntentDetailsParameters_OperationalIntentId struct {
+	union json.RawMessage
 }
 
 // PutOperationalIntentReferenceParameters Parameters for a request to create an OperationalIntentReference in the DSS. A subscription to changes overlapping this volume may be implicitly created, but this can be overridden by providing the (optional) 'subscription_id' to use. Note: The implicit subscription is managed by the DSS, not the USS.
@@ -693,6 +1301,9 @@ type SubscriptionUssBaseURL struct {
 	union json.RawMessage
 }
 
+// TextShortType A free text with a maximum length of 200 characters
+type TextShortType = string
+
 // Time defines model for Time.
 type Time struct {
 	Format TimeFormat `json:"format"`
@@ -740,6 +1351,27 @@ type UssAvailabilityStatusResponse struct {
 
 // UssBaseURL The base URL of a USS implementation of part or all of the USS-USS API. Per the USS-USS API, the full URL of a particular resource can be constructed by appending, e.g., `/uss/v1/{resource}/{id}` to this base URL. Accordingly, this URL may not have a trailing '/' character.
 type UssBaseURL = string
+
+// VehicleTelemetry Vehicle position, altitude, and velocity.
+type VehicleTelemetry struct {
+	// Position Location of the vehicle (UAS) as reported for UTM. Note: 'accuracy' values are required when extrapolated field is true.
+	Position     *Position `json:"position,omitempty"`
+	TimeMeasured Time      `json:"time_measured"`
+	Velocity     *Velocity `json:"velocity,omitempty"`
+}
+
+// Velocity defines model for Velocity.
+type Velocity struct {
+	// Speed Ground speed in meters/second.
+	Speed float32 `json:"speed"`
+
+	// Track Direction of flight expressed as a "True North-based" ground track angle. This value is provided in degrees East of North with a minimum resolution of 1 degree. A value of 360 indicates invalid, no value, or unknown.
+	Track      *float32           `json:"track,omitempty"`
+	UnitsSpeed VelocityUnitsSpeed `json:"units_speed"`
+}
+
+// VelocityUnitsSpeed defines model for Velocity.UnitsSpeed.
+type VelocityUnitsSpeed string
 
 // Volume3D A three-dimensional geographic volume consisting of a vertically-extruded shape. Exactly one outline must be specified.
 type Volume3D struct {
@@ -801,6 +1433,12 @@ type Volume4D_TimeStart struct {
 // authorityContextKey is the context key for Authority security scheme
 type authorityContextKey string
 
+// GetOperationalIntentDetailsParams defines parameters for GetOperationalIntentDetails.
+type GetOperationalIntentDetailsParams struct {
+	// Version This optional field not part of the original F3548 standard API allows a remote USS to request a specific version of the operational intent details.  USSs are not required to implement support for this field.  If implemented, the USS must make available the published and the pending versions of the operational intent.  It is not required for older versions to be available.
+	Version *EntityVersion `form:"version,omitempty" json:"version,omitempty"`
+}
+
 // QueryConstraintReferencesJSONRequestBody defines body for QueryConstraintReferences for application/json ContentType.
 type QueryConstraintReferencesJSONRequestBody = QueryConstraintReferenceParameters
 
@@ -833,6 +1471,303 @@ type UpdateSubscriptionJSONRequestBody = PutSubscriptionParameters
 
 // SetUssAvailabilityJSONRequestBody defines body for SetUssAvailability for application/json ContentType.
 type SetUssAvailabilityJSONRequestBody = SetUssAvailabilityStatusParameters
+
+// NotifyConstraintDetailsChangedJSONRequestBody defines body for NotifyConstraintDetailsChanged for application/json ContentType.
+type NotifyConstraintDetailsChangedJSONRequestBody = PutConstraintDetailsParameters
+
+// NotifyOperationalIntentDetailsChangedJSONRequestBody defines body for NotifyOperationalIntentDetailsChanged for application/json ContentType.
+type NotifyOperationalIntentDetailsChangedJSONRequestBody = PutOperationalIntentDetailsParameters
+
+// MakeUssReportJSONRequestBody defines body for MakeUssReport for application/json ContentType.
+type MakeUssReportJSONRequestBody = ErrorReport
+
+// AsTextShortType returns the union data inside the Authority_ContactName as a TextShortType
+func (t Authority_ContactName) AsTextShortType() (TextShortType, error) {
+	var body TextShortType
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromTextShortType overwrites any union data inside the Authority_ContactName as the provided TextShortType
+func (t *Authority_ContactName) FromTextShortType(v TextShortType) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeTextShortType performs a merge with any union data inside the Authority_ContactName, using the provided TextShortType
+func (t *Authority_ContactName) MergeTextShortType(v TextShortType) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t Authority_ContactName) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *Authority_ContactName) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsTextShortType returns the union data inside the Authority_Email as a TextShortType
+func (t Authority_Email) AsTextShortType() (TextShortType, error) {
+	var body TextShortType
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromTextShortType overwrites any union data inside the Authority_Email as the provided TextShortType
+func (t *Authority_Email) FromTextShortType(v TextShortType) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeTextShortType performs a merge with any union data inside the Authority_Email, using the provided TextShortType
+func (t *Authority_Email) MergeTextShortType(v TextShortType) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t Authority_Email) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *Authority_Email) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsTextShortType returns the union data inside the Authority_Name as a TextShortType
+func (t Authority_Name) AsTextShortType() (TextShortType, error) {
+	var body TextShortType
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromTextShortType overwrites any union data inside the Authority_Name as the provided TextShortType
+func (t *Authority_Name) FromTextShortType(v TextShortType) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeTextShortType performs a merge with any union data inside the Authority_Name, using the provided TextShortType
+func (t *Authority_Name) MergeTextShortType(v TextShortType) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t Authority_Name) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *Authority_Name) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsTextShortType returns the union data inside the Authority_Phone as a TextShortType
+func (t Authority_Phone) AsTextShortType() (TextShortType, error) {
+	var body TextShortType
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromTextShortType overwrites any union data inside the Authority_Phone as the provided TextShortType
+func (t *Authority_Phone) FromTextShortType(v TextShortType) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeTextShortType performs a merge with any union data inside the Authority_Phone, using the provided TextShortType
+func (t *Authority_Phone) MergeTextShortType(v TextShortType) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t Authority_Phone) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *Authority_Phone) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsCodeAuthorityRole returns the union data inside the Authority_Purpose as a CodeAuthorityRole
+func (t Authority_Purpose) AsCodeAuthorityRole() (CodeAuthorityRole, error) {
+	var body CodeAuthorityRole
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCodeAuthorityRole overwrites any union data inside the Authority_Purpose as the provided CodeAuthorityRole
+func (t *Authority_Purpose) FromCodeAuthorityRole(v CodeAuthorityRole) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCodeAuthorityRole performs a merge with any union data inside the Authority_Purpose, using the provided CodeAuthorityRole
+func (t *Authority_Purpose) MergeCodeAuthorityRole(v CodeAuthorityRole) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t Authority_Purpose) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *Authority_Purpose) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsTextShortType returns the union data inside the Authority_Service as a TextShortType
+func (t Authority_Service) AsTextShortType() (TextShortType, error) {
+	var body TextShortType
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromTextShortType overwrites any union data inside the Authority_Service as the provided TextShortType
+func (t *Authority_Service) FromTextShortType(v TextShortType) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeTextShortType performs a merge with any union data inside the Authority_Service, using the provided TextShortType
+func (t *Authority_Service) MergeTextShortType(v TextShortType) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t Authority_Service) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *Authority_Service) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsTextShortType returns the union data inside the Authority_SiteUrl as a TextShortType
+func (t Authority_SiteUrl) AsTextShortType() (TextShortType, error) {
+	var body TextShortType
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromTextShortType overwrites any union data inside the Authority_SiteUrl as the provided TextShortType
+func (t *Authority_SiteUrl) FromTextShortType(v TextShortType) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeTextShortType performs a merge with any union data inside the Authority_SiteUrl, using the provided TextShortType
+func (t *Authority_SiteUrl) MergeTextShortType(v TextShortType) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t Authority_SiteUrl) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *Authority_SiteUrl) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsGeoZone returns the union data inside the ConstraintDetails_Geozone as a GeoZone
+func (t ConstraintDetails_Geozone) AsGeoZone() (GeoZone, error) {
+	var body GeoZone
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromGeoZone overwrites any union data inside the ConstraintDetails_Geozone as the provided GeoZone
+func (t *ConstraintDetails_Geozone) FromGeoZone(v GeoZone) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeGeoZone performs a merge with any union data inside the ConstraintDetails_Geozone, using the provided GeoZone
+func (t *ConstraintDetails_Geozone) MergeGeoZone(v GeoZone) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ConstraintDetails_Geozone) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ConstraintDetails_Geozone) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
 
 // AsEntityOVN returns the union data inside the ConstraintReference_Ovn as a EntityOVN
 func (t ConstraintReference_Ovn) AsEntityOVN() (EntityOVN, error) {
@@ -1050,6 +1985,366 @@ func (t *ExchangeRecord_ResponseTime) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsCodeCountryISOType returns the union data inside the GeoZone_Country as a CodeCountryISOType
+func (t GeoZone_Country) AsCodeCountryISOType() (CodeCountryISOType, error) {
+	var body CodeCountryISOType
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCodeCountryISOType overwrites any union data inside the GeoZone_Country as the provided CodeCountryISOType
+func (t *GeoZone_Country) FromCodeCountryISOType(v CodeCountryISOType) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCodeCountryISOType performs a merge with any union data inside the GeoZone_Country, using the provided CodeCountryISOType
+func (t *GeoZone_Country) MergeCodeCountryISOType(v CodeCountryISOType) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t GeoZone_Country) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *GeoZone_Country) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsCodeZoneIdentifierType returns the union data inside the GeoZone_Identifier as a CodeZoneIdentifierType
+func (t GeoZone_Identifier) AsCodeZoneIdentifierType() (CodeZoneIdentifierType, error) {
+	var body CodeZoneIdentifierType
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCodeZoneIdentifierType overwrites any union data inside the GeoZone_Identifier as the provided CodeZoneIdentifierType
+func (t *GeoZone_Identifier) FromCodeZoneIdentifierType(v CodeZoneIdentifierType) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCodeZoneIdentifierType performs a merge with any union data inside the GeoZone_Identifier, using the provided CodeZoneIdentifierType
+func (t *GeoZone_Identifier) MergeCodeZoneIdentifierType(v CodeZoneIdentifierType) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t GeoZone_Identifier) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *GeoZone_Identifier) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsTextShortType returns the union data inside the GeoZone_Message as a TextShortType
+func (t GeoZone_Message) AsTextShortType() (TextShortType, error) {
+	var body TextShortType
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromTextShortType overwrites any union data inside the GeoZone_Message as the provided TextShortType
+func (t *GeoZone_Message) FromTextShortType(v TextShortType) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeTextShortType performs a merge with any union data inside the GeoZone_Message, using the provided TextShortType
+func (t *GeoZone_Message) MergeTextShortType(v TextShortType) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t GeoZone_Message) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *GeoZone_Message) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsTextShortType returns the union data inside the GeoZone_Name as a TextShortType
+func (t GeoZone_Name) AsTextShortType() (TextShortType, error) {
+	var body TextShortType
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromTextShortType overwrites any union data inside the GeoZone_Name as the provided TextShortType
+func (t *GeoZone_Name) FromTextShortType(v TextShortType) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeTextShortType performs a merge with any union data inside the GeoZone_Name, using the provided TextShortType
+func (t *GeoZone_Name) MergeTextShortType(v TextShortType) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t GeoZone_Name) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *GeoZone_Name) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsCodeYesNoType returns the union data inside the GeoZone_RegulationExemption as a CodeYesNoType
+func (t GeoZone_RegulationExemption) AsCodeYesNoType() (CodeYesNoType, error) {
+	var body CodeYesNoType
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCodeYesNoType overwrites any union data inside the GeoZone_RegulationExemption as the provided CodeYesNoType
+func (t *GeoZone_RegulationExemption) FromCodeYesNoType(v CodeYesNoType) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCodeYesNoType performs a merge with any union data inside the GeoZone_RegulationExemption, using the provided CodeYesNoType
+func (t *GeoZone_RegulationExemption) MergeCodeYesNoType(v CodeYesNoType) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t GeoZone_RegulationExemption) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *GeoZone_RegulationExemption) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsCodeRestrictionType returns the union data inside the GeoZone_Restriction as a CodeRestrictionType
+func (t GeoZone_Restriction) AsCodeRestrictionType() (CodeRestrictionType, error) {
+	var body CodeRestrictionType
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCodeRestrictionType overwrites any union data inside the GeoZone_Restriction as the provided CodeRestrictionType
+func (t *GeoZone_Restriction) FromCodeRestrictionType(v CodeRestrictionType) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCodeRestrictionType performs a merge with any union data inside the GeoZone_Restriction, using the provided CodeRestrictionType
+func (t *GeoZone_Restriction) MergeCodeRestrictionType(v CodeRestrictionType) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t GeoZone_Restriction) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *GeoZone_Restriction) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsCodeZoneType returns the union data inside the GeoZone_Type as a CodeZoneType
+func (t GeoZone_Type) AsCodeZoneType() (CodeZoneType, error) {
+	var body CodeZoneType
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCodeZoneType overwrites any union data inside the GeoZone_Type as the provided CodeZoneType
+func (t *GeoZone_Type) FromCodeZoneType(v CodeZoneType) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCodeZoneType performs a merge with any union data inside the GeoZone_Type, using the provided CodeZoneType
+func (t *GeoZone_Type) MergeCodeZoneType(v CodeZoneType) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t GeoZone_Type) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *GeoZone_Type) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsCodeUSpaceClassType returns the union data inside the GeoZone_USpaceClass as a CodeUSpaceClassType
+func (t GeoZone_USpaceClass) AsCodeUSpaceClassType() (CodeUSpaceClassType, error) {
+	var body CodeUSpaceClassType
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCodeUSpaceClassType overwrites any union data inside the GeoZone_USpaceClass as the provided CodeUSpaceClassType
+func (t *GeoZone_USpaceClass) FromCodeUSpaceClassType(v CodeUSpaceClassType) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCodeUSpaceClassType performs a merge with any union data inside the GeoZone_USpaceClass, using the provided CodeUSpaceClassType
+func (t *GeoZone_USpaceClass) MergeCodeUSpaceClassType(v CodeUSpaceClassType) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t GeoZone_USpaceClass) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *GeoZone_USpaceClass) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsTime returns the union data inside the GetOperationalIntentTelemetryResponse_NextTelemetryOpportunity as a Time
+func (t GetOperationalIntentTelemetryResponse_NextTelemetryOpportunity) AsTime() (Time, error) {
+	var body Time
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromTime overwrites any union data inside the GetOperationalIntentTelemetryResponse_NextTelemetryOpportunity as the provided Time
+func (t *GetOperationalIntentTelemetryResponse_NextTelemetryOpportunity) FromTime(v Time) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeTime performs a merge with any union data inside the GetOperationalIntentTelemetryResponse_NextTelemetryOpportunity, using the provided Time
+func (t *GetOperationalIntentTelemetryResponse_NextTelemetryOpportunity) MergeTime(v Time) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t GetOperationalIntentTelemetryResponse_NextTelemetryOpportunity) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *GetOperationalIntentTelemetryResponse_NextTelemetryOpportunity) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsEntityID returns the union data inside the GetOperationalIntentTelemetryResponse_OperationalIntentId as a EntityID
+func (t GetOperationalIntentTelemetryResponse_OperationalIntentId) AsEntityID() (EntityID, error) {
+	var body EntityID
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromEntityID overwrites any union data inside the GetOperationalIntentTelemetryResponse_OperationalIntentId as the provided EntityID
+func (t *GetOperationalIntentTelemetryResponse_OperationalIntentId) FromEntityID(v EntityID) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeEntityID performs a merge with any union data inside the GetOperationalIntentTelemetryResponse_OperationalIntentId, using the provided EntityID
+func (t *GetOperationalIntentTelemetryResponse_OperationalIntentId) MergeEntityID(v EntityID) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t GetOperationalIntentTelemetryResponse_OperationalIntentId) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *GetOperationalIntentTelemetryResponse_OperationalIntentId) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsSubscriptionUssBaseURL returns the union data inside the ImplicitSubscriptionParameters_UssBaseUrl as a SubscriptionUssBaseURL
 func (t ImplicitSubscriptionParameters_UssBaseUrl) AsSubscriptionUssBaseURL() (SubscriptionUssBaseURL, error) {
 	var body SubscriptionUssBaseURL
@@ -1262,6 +2557,150 @@ func (t OperationalIntentUssBaseURL) MarshalJSON() ([]byte, error) {
 }
 
 func (t *OperationalIntentUssBaseURL) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsConstraint returns the union data inside the PutConstraintDetailsParameters_Constraint as a Constraint
+func (t PutConstraintDetailsParameters_Constraint) AsConstraint() (Constraint, error) {
+	var body Constraint
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromConstraint overwrites any union data inside the PutConstraintDetailsParameters_Constraint as the provided Constraint
+func (t *PutConstraintDetailsParameters_Constraint) FromConstraint(v Constraint) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeConstraint performs a merge with any union data inside the PutConstraintDetailsParameters_Constraint, using the provided Constraint
+func (t *PutConstraintDetailsParameters_Constraint) MergeConstraint(v Constraint) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PutConstraintDetailsParameters_Constraint) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PutConstraintDetailsParameters_Constraint) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsEntityID returns the union data inside the PutConstraintDetailsParameters_ConstraintId as a EntityID
+func (t PutConstraintDetailsParameters_ConstraintId) AsEntityID() (EntityID, error) {
+	var body EntityID
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromEntityID overwrites any union data inside the PutConstraintDetailsParameters_ConstraintId as the provided EntityID
+func (t *PutConstraintDetailsParameters_ConstraintId) FromEntityID(v EntityID) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeEntityID performs a merge with any union data inside the PutConstraintDetailsParameters_ConstraintId, using the provided EntityID
+func (t *PutConstraintDetailsParameters_ConstraintId) MergeEntityID(v EntityID) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PutConstraintDetailsParameters_ConstraintId) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PutConstraintDetailsParameters_ConstraintId) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsOperationalIntent returns the union data inside the PutOperationalIntentDetailsParameters_OperationalIntent as a OperationalIntent
+func (t PutOperationalIntentDetailsParameters_OperationalIntent) AsOperationalIntent() (OperationalIntent, error) {
+	var body OperationalIntent
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOperationalIntent overwrites any union data inside the PutOperationalIntentDetailsParameters_OperationalIntent as the provided OperationalIntent
+func (t *PutOperationalIntentDetailsParameters_OperationalIntent) FromOperationalIntent(v OperationalIntent) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOperationalIntent performs a merge with any union data inside the PutOperationalIntentDetailsParameters_OperationalIntent, using the provided OperationalIntent
+func (t *PutOperationalIntentDetailsParameters_OperationalIntent) MergeOperationalIntent(v OperationalIntent) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PutOperationalIntentDetailsParameters_OperationalIntent) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PutOperationalIntentDetailsParameters_OperationalIntent) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsEntityID returns the union data inside the PutOperationalIntentDetailsParameters_OperationalIntentId as a EntityID
+func (t PutOperationalIntentDetailsParameters_OperationalIntentId) AsEntityID() (EntityID, error) {
+	var body EntityID
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromEntityID overwrites any union data inside the PutOperationalIntentDetailsParameters_OperationalIntentId as the provided EntityID
+func (t *PutOperationalIntentDetailsParameters_OperationalIntentId) FromEntityID(v EntityID) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeEntityID performs a merge with any union data inside the PutOperationalIntentDetailsParameters_OperationalIntentId, using the provided EntityID
+func (t *PutOperationalIntentDetailsParameters_OperationalIntentId) MergeEntityID(v EntityID) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PutOperationalIntentDetailsParameters_OperationalIntentId) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PutOperationalIntentDetailsParameters_OperationalIntentId) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -1954,6 +3393,30 @@ type ClientInterface interface {
 	SetUssAvailabilityWithBody(ctx context.Context, ussId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	SetUssAvailability(ctx context.Context, ussId string, body SetUssAvailabilityJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// NotifyConstraintDetailsChangedWithBody request with any body
+	NotifyConstraintDetailsChangedWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	NotifyConstraintDetailsChanged(ctx context.Context, body NotifyConstraintDetailsChangedJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetConstraintDetails request
+	GetConstraintDetails(ctx context.Context, entityid EntityID, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// NotifyOperationalIntentDetailsChangedWithBody request with any body
+	NotifyOperationalIntentDetailsChangedWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	NotifyOperationalIntentDetailsChanged(ctx context.Context, body NotifyOperationalIntentDetailsChangedJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetOperationalIntentDetails request
+	GetOperationalIntentDetails(ctx context.Context, entityid EntityID, params *GetOperationalIntentDetailsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetOperationalIntentTelemetry request
+	GetOperationalIntentTelemetry(ctx context.Context, entityid EntityID, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// MakeUssReportWithBody request with any body
+	MakeUssReportWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	MakeUssReport(ctx context.Context, body MakeUssReportJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 }
 
 func (c *DSSClient) QueryConstraintReferencesWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -2294,6 +3757,114 @@ func (c *DSSClient) SetUssAvailabilityWithBody(ctx context.Context, ussId string
 
 func (c *DSSClient) SetUssAvailability(ctx context.Context, ussId string, body SetUssAvailabilityJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSetUssAvailabilityRequest(c.Server, ussId, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *DSSClient) NotifyConstraintDetailsChangedWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewNotifyConstraintDetailsChangedRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *DSSClient) NotifyConstraintDetailsChanged(ctx context.Context, body NotifyConstraintDetailsChangedJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewNotifyConstraintDetailsChangedRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *DSSClient) GetConstraintDetails(ctx context.Context, entityid EntityID, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetConstraintDetailsRequest(c.Server, entityid)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *DSSClient) NotifyOperationalIntentDetailsChangedWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewNotifyOperationalIntentDetailsChangedRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *DSSClient) NotifyOperationalIntentDetailsChanged(ctx context.Context, body NotifyOperationalIntentDetailsChangedJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewNotifyOperationalIntentDetailsChangedRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *DSSClient) GetOperationalIntentDetails(ctx context.Context, entityid EntityID, params *GetOperationalIntentDetailsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetOperationalIntentDetailsRequest(c.Server, entityid, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *DSSClient) GetOperationalIntentTelemetry(ctx context.Context, entityid EntityID, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetOperationalIntentTelemetryRequest(c.Server, entityid)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *DSSClient) MakeUssReportWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewMakeUssReportRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *DSSClient) MakeUssReport(ctx context.Context, body MakeUssReportJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewMakeUssReportRequest(c.Server, body)
 	if err != nil {
 		return nil, err
 	}
@@ -3073,6 +4644,255 @@ func NewSetUssAvailabilityRequestWithBody(server string, ussId string, contentTy
 	return req, nil
 }
 
+// NewNotifyConstraintDetailsChangedRequest calls the generic NotifyConstraintDetailsChanged builder with application/json body
+func NewNotifyConstraintDetailsChangedRequest(server string, body NotifyConstraintDetailsChangedJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewNotifyConstraintDetailsChangedRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewNotifyConstraintDetailsChangedRequestWithBody generates requests for NotifyConstraintDetailsChanged with any type of body
+func NewNotifyConstraintDetailsChangedRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/uss/v1/constraints")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewGetConstraintDetailsRequest generates requests for GetConstraintDetails
+func NewGetConstraintDetailsRequest(server string, entityid EntityID) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "entityid", entityid, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/uss/v1/constraints/%s", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewNotifyOperationalIntentDetailsChangedRequest calls the generic NotifyOperationalIntentDetailsChanged builder with application/json body
+func NewNotifyOperationalIntentDetailsChangedRequest(server string, body NotifyOperationalIntentDetailsChangedJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewNotifyOperationalIntentDetailsChangedRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewNotifyOperationalIntentDetailsChangedRequestWithBody generates requests for NotifyOperationalIntentDetailsChanged with any type of body
+func NewNotifyOperationalIntentDetailsChangedRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/uss/v1/operational_intents")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewGetOperationalIntentDetailsRequest generates requests for GetOperationalIntentDetails
+func NewGetOperationalIntentDetailsRequest(server string, entityid EntityID, params *GetOperationalIntentDetailsParams) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "entityid", entityid, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/uss/v1/operational_intents/%s", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.Version != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "version", *params.Version, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: "int32"}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewGetOperationalIntentTelemetryRequest generates requests for GetOperationalIntentTelemetry
+func NewGetOperationalIntentTelemetryRequest(server string, entityid EntityID) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "entityid", entityid, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/uss/v1/operational_intents/%s/telemetry", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewMakeUssReportRequest calls the generic MakeUssReport builder with application/json body
+func NewMakeUssReportRequest(server string, body MakeUssReportJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewMakeUssReportRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewMakeUssReportRequestWithBody generates requests for MakeUssReport with any type of body
+func NewMakeUssReportRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/uss/v1/reports")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
 func (c *DSSClient) applyEditors(ctx context.Context, req *http.Request, additionalEditors []RequestEditorFn) error {
 	for _, r := range c.RequestEditors {
 		if err := r(ctx, req); err != nil {
@@ -3191,6 +5011,30 @@ type ClientWithResponsesInterface interface {
 	SetUssAvailabilityWithBodyWithResponse(ctx context.Context, ussId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SetUssAvailabilityClientResponse, error)
 
 	SetUssAvailabilityWithResponse(ctx context.Context, ussId string, body SetUssAvailabilityJSONRequestBody, reqEditors ...RequestEditorFn) (*SetUssAvailabilityClientResponse, error)
+
+	// NotifyConstraintDetailsChangedWithBodyWithResponse request with any body
+	NotifyConstraintDetailsChangedWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*NotifyConstraintDetailsChangedClientResponse, error)
+
+	NotifyConstraintDetailsChangedWithResponse(ctx context.Context, body NotifyConstraintDetailsChangedJSONRequestBody, reqEditors ...RequestEditorFn) (*NotifyConstraintDetailsChangedClientResponse, error)
+
+	// GetConstraintDetailsWithResponse request
+	GetConstraintDetailsWithResponse(ctx context.Context, entityid EntityID, reqEditors ...RequestEditorFn) (*GetConstraintDetailsClientResponse, error)
+
+	// NotifyOperationalIntentDetailsChangedWithBodyWithResponse request with any body
+	NotifyOperationalIntentDetailsChangedWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*NotifyOperationalIntentDetailsChangedClientResponse, error)
+
+	NotifyOperationalIntentDetailsChangedWithResponse(ctx context.Context, body NotifyOperationalIntentDetailsChangedJSONRequestBody, reqEditors ...RequestEditorFn) (*NotifyOperationalIntentDetailsChangedClientResponse, error)
+
+	// GetOperationalIntentDetailsWithResponse request
+	GetOperationalIntentDetailsWithResponse(ctx context.Context, entityid EntityID, params *GetOperationalIntentDetailsParams, reqEditors ...RequestEditorFn) (*GetOperationalIntentDetailsClientResponse, error)
+
+	// GetOperationalIntentTelemetryWithResponse request
+	GetOperationalIntentTelemetryWithResponse(ctx context.Context, entityid EntityID, reqEditors ...RequestEditorFn) (*GetOperationalIntentTelemetryClientResponse, error)
+
+	// MakeUssReportWithBodyWithResponse request with any body
+	MakeUssReportWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*MakeUssReportClientResponse, error)
+
+	MakeUssReportWithResponse(ctx context.Context, body MakeUssReportJSONRequestBody, reqEditors ...RequestEditorFn) (*MakeUssReportClientResponse, error)
 }
 
 type QueryConstraintReferencesClientResponse struct {
@@ -3831,6 +5675,215 @@ func (r SetUssAvailabilityClientResponse) ContentType() string {
 	return ""
 }
 
+type NotifyConstraintDetailsChangedClientResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON400      *ErrorResponse
+	JSON401      *ErrorResponse
+	JSON403      *ErrorResponse
+	JSON409      *ErrorResponse
+	JSON429      *ErrorResponse
+}
+
+// Status returns HTTPResponse.Status
+func (r NotifyConstraintDetailsChangedClientResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r NotifyConstraintDetailsChangedClientResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r NotifyConstraintDetailsChangedClientResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetConstraintDetailsClientResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *GetConstraintDetailsResponse
+	JSON400      *ErrorResponse
+	JSON401      *ErrorResponse
+	JSON403      *ErrorResponse
+	JSON404      *ErrorResponse
+	JSON429      *ErrorResponse
+}
+
+// Status returns HTTPResponse.Status
+func (r GetConstraintDetailsClientResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetConstraintDetailsClientResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetConstraintDetailsClientResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type NotifyOperationalIntentDetailsChangedClientResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON400      *ErrorResponse
+	JSON401      *ErrorResponse
+	JSON403      *ErrorResponse
+	JSON409      *ErrorResponse
+	JSON429      *ErrorResponse
+}
+
+// Status returns HTTPResponse.Status
+func (r NotifyOperationalIntentDetailsChangedClientResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r NotifyOperationalIntentDetailsChangedClientResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r NotifyOperationalIntentDetailsChangedClientResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetOperationalIntentDetailsClientResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *GetOperationalIntentDetailsResponse
+	JSON400      *ErrorResponse
+	JSON401      *ErrorResponse
+	JSON403      *ErrorResponse
+	JSON404      *ErrorResponse
+	JSON429      *ErrorResponse
+}
+
+// Status returns HTTPResponse.Status
+func (r GetOperationalIntentDetailsClientResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetOperationalIntentDetailsClientResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetOperationalIntentDetailsClientResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetOperationalIntentTelemetryClientResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *GetOperationalIntentTelemetryResponse
+	JSON400      *ErrorResponse
+	JSON401      *ErrorResponse
+	JSON403      *ErrorResponse
+	JSON404      *ErrorResponse
+	JSON409      *ErrorResponse
+	JSON412      *ErrorResponse
+	JSON429      *ErrorResponse
+}
+
+// Status returns HTTPResponse.Status
+func (r GetOperationalIntentTelemetryClientResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetOperationalIntentTelemetryClientResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetOperationalIntentTelemetryClientResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type MakeUssReportClientResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON201      *ErrorReport
+	JSON400      *ErrorResponse
+	JSON401      *ErrorResponse
+	JSON403      *ErrorResponse
+	JSON429      *ErrorResponse
+}
+
+// Status returns HTTPResponse.Status
+func (r MakeUssReportClientResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r MakeUssReportClientResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r MakeUssReportClientResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 // QueryConstraintReferencesWithBodyWithResponse request with arbitrary body returning *QueryConstraintReferencesClientResponse
 func (c *ClientWithResponses) QueryConstraintReferencesWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*QueryConstraintReferencesClientResponse, error) {
 	rsp, err := c.QueryConstraintReferencesWithBody(ctx, contentType, body, reqEditors...)
@@ -4079,6 +6132,84 @@ func (c *ClientWithResponses) SetUssAvailabilityWithResponse(ctx context.Context
 		return nil, err
 	}
 	return ParseSetUssAvailabilityClientResponse(rsp)
+}
+
+// NotifyConstraintDetailsChangedWithBodyWithResponse request with arbitrary body returning *NotifyConstraintDetailsChangedClientResponse
+func (c *ClientWithResponses) NotifyConstraintDetailsChangedWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*NotifyConstraintDetailsChangedClientResponse, error) {
+	rsp, err := c.NotifyConstraintDetailsChangedWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseNotifyConstraintDetailsChangedClientResponse(rsp)
+}
+
+func (c *ClientWithResponses) NotifyConstraintDetailsChangedWithResponse(ctx context.Context, body NotifyConstraintDetailsChangedJSONRequestBody, reqEditors ...RequestEditorFn) (*NotifyConstraintDetailsChangedClientResponse, error) {
+	rsp, err := c.NotifyConstraintDetailsChanged(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseNotifyConstraintDetailsChangedClientResponse(rsp)
+}
+
+// GetConstraintDetailsWithResponse request returning *GetConstraintDetailsClientResponse
+func (c *ClientWithResponses) GetConstraintDetailsWithResponse(ctx context.Context, entityid EntityID, reqEditors ...RequestEditorFn) (*GetConstraintDetailsClientResponse, error) {
+	rsp, err := c.GetConstraintDetails(ctx, entityid, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetConstraintDetailsClientResponse(rsp)
+}
+
+// NotifyOperationalIntentDetailsChangedWithBodyWithResponse request with arbitrary body returning *NotifyOperationalIntentDetailsChangedClientResponse
+func (c *ClientWithResponses) NotifyOperationalIntentDetailsChangedWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*NotifyOperationalIntentDetailsChangedClientResponse, error) {
+	rsp, err := c.NotifyOperationalIntentDetailsChangedWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseNotifyOperationalIntentDetailsChangedClientResponse(rsp)
+}
+
+func (c *ClientWithResponses) NotifyOperationalIntentDetailsChangedWithResponse(ctx context.Context, body NotifyOperationalIntentDetailsChangedJSONRequestBody, reqEditors ...RequestEditorFn) (*NotifyOperationalIntentDetailsChangedClientResponse, error) {
+	rsp, err := c.NotifyOperationalIntentDetailsChanged(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseNotifyOperationalIntentDetailsChangedClientResponse(rsp)
+}
+
+// GetOperationalIntentDetailsWithResponse request returning *GetOperationalIntentDetailsClientResponse
+func (c *ClientWithResponses) GetOperationalIntentDetailsWithResponse(ctx context.Context, entityid EntityID, params *GetOperationalIntentDetailsParams, reqEditors ...RequestEditorFn) (*GetOperationalIntentDetailsClientResponse, error) {
+	rsp, err := c.GetOperationalIntentDetails(ctx, entityid, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetOperationalIntentDetailsClientResponse(rsp)
+}
+
+// GetOperationalIntentTelemetryWithResponse request returning *GetOperationalIntentTelemetryClientResponse
+func (c *ClientWithResponses) GetOperationalIntentTelemetryWithResponse(ctx context.Context, entityid EntityID, reqEditors ...RequestEditorFn) (*GetOperationalIntentTelemetryClientResponse, error) {
+	rsp, err := c.GetOperationalIntentTelemetry(ctx, entityid, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetOperationalIntentTelemetryClientResponse(rsp)
+}
+
+// MakeUssReportWithBodyWithResponse request with arbitrary body returning *MakeUssReportClientResponse
+func (c *ClientWithResponses) MakeUssReportWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*MakeUssReportClientResponse, error) {
+	rsp, err := c.MakeUssReportWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMakeUssReportClientResponse(rsp)
+}
+
+func (c *ClientWithResponses) MakeUssReportWithResponse(ctx context.Context, body MakeUssReportJSONRequestBody, reqEditors ...RequestEditorFn) (*MakeUssReportClientResponse, error) {
+	rsp, err := c.MakeUssReport(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMakeUssReportClientResponse(rsp)
 }
 
 // ParseQueryConstraintReferencesClientResponse parses an HTTP response from a QueryConstraintReferencesWithResponse call
@@ -5222,6 +7353,365 @@ func ParseSetUssAvailabilityClientResponse(rsp *http.Response) (*SetUssAvailabil
 			return nil, err
 		}
 		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseNotifyConstraintDetailsChangedClientResponse parses an HTTP response from a NotifyConstraintDetailsChangedWithResponse call
+func ParseNotifyConstraintDetailsChangedClientResponse(rsp *http.Response) (*NotifyConstraintDetailsChangedClientResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &NotifyConstraintDetailsChangedClientResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetConstraintDetailsClientResponse parses an HTTP response from a GetConstraintDetailsWithResponse call
+func ParseGetConstraintDetailsClientResponse(rsp *http.Response) (*GetConstraintDetailsClientResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetConstraintDetailsClientResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest GetConstraintDetailsResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseNotifyOperationalIntentDetailsChangedClientResponse parses an HTTP response from a NotifyOperationalIntentDetailsChangedWithResponse call
+func ParseNotifyOperationalIntentDetailsChangedClientResponse(rsp *http.Response) (*NotifyOperationalIntentDetailsChangedClientResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &NotifyOperationalIntentDetailsChangedClientResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetOperationalIntentDetailsClientResponse parses an HTTP response from a GetOperationalIntentDetailsWithResponse call
+func ParseGetOperationalIntentDetailsClientResponse(rsp *http.Response) (*GetOperationalIntentDetailsClientResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetOperationalIntentDetailsClientResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest GetOperationalIntentDetailsResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetOperationalIntentTelemetryClientResponse parses an HTTP response from a GetOperationalIntentTelemetryWithResponse call
+func ParseGetOperationalIntentTelemetryClientResponse(rsp *http.Response) (*GetOperationalIntentTelemetryClientResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetOperationalIntentTelemetryClientResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest GetOperationalIntentTelemetryResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 412:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON412 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseMakeUssReportClientResponse parses an HTTP response from a MakeUssReportWithResponse call
+func ParseMakeUssReportClientResponse(rsp *http.Response) (*MakeUssReportClientResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &MakeUssReportClientResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest ErrorReport
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
 		var dest ErrorResponse
