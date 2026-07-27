@@ -203,8 +203,10 @@ if err != nil {
 	// handle request error
 }
 
-for _, volume := range operationalIntent.Details.Volumes {
-	// inspect volume.Volume, volume.TimeStart, and volume.TimeEnd
+if operationalIntent.Details.Volumes != nil {
+	for _, volume := range *operationalIntent.Details.Volumes {
+		// inspect volume.Volume, volume.TimeStart, and volume.TimeEnd
+	}
 }
 ```
 
