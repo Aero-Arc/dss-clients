@@ -193,6 +193,28 @@ For request/response shapes, import the generated package for the relevant API:
 import "github.com/Aero-Arc/dss-clients/interuss/gen/scdv1"
 ```
 
+An operational intent query returns DSS references rather than detailed flight
+volumes. The wrapper can use a reference to fetch the full intent directly from
+the managing USS:
+
+```go
+operationalIntent, err := client.GetOperationalIntent(ctx, reference)
+if err != nil {
+	// handle request error
+}
+
+if operationalIntent.Details.Volumes != nil {
+	for _, volume := range *operationalIntent.Details.Volumes {
+		// inspect volume.Volume, volume.TimeStart, and volume.TimeEnd
+	}
+}
+```
+
+`GetOperationalIntent` hides the generated status-specific fields such as
+`JSON200`. A non-success HTTP response is returned as `*interuss.SCDResponseError`,
+which exposes `StatusCode`, `Status`, and the raw response `Body`. Use
+`NewSCDPeer` directly when access to the full generated response is needed.
+
 The generated APIs use wrapper types for UUID-shaped path parameters. Use these
 helpers to construct those types from normal UUID strings:
 

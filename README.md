@@ -49,7 +49,9 @@ use `interuss.StaticTokenSource` when the caller already has a bearer token.
 ## Regenerating
 
 Generated code should not be edited manually. Update the DSS submodule and/or
-`interuss/gen/*/oapi-codegen.yaml`, then regenerate.
+the relevant `oapi-codegen` configuration, then regenerate. Most configurations
+are in `interuss/gen/<package>/oapi-codegen.yaml`; the SCD configuration is in
+`interuss/openapi/scdv1.yaml` because it generates both DSS and peer-USS APIs.
 
 Initialize submodules after cloning:
 
@@ -79,8 +81,11 @@ GOCACHE=/tmp/go-build-cache-dss-clients go test ./...
 
 ## Generator Config Notes
 
-Each package has its own `oapi-codegen` config in `interuss/gen/<package>/oapi-codegen.yaml`.
-The configs intentionally generate only:
+Each package has its own `oapi-codegen` config. RID and AUX configs are stored
+alongside their generated output in `interuss/gen/<package>/oapi-codegen.yaml`.
+The SCD config is stored separately at `interuss/openapi/scdv1.yaml`.
+
+All configs generate only:
 
 ```yaml
 generate:
@@ -88,13 +93,22 @@ generate:
   client: true
 ```
 
-The DSS specs also contain USS-facing endpoints in some files, so the configs
-filter to DSS operations only:
+RID and AUX configs filter to DSS operations only:
 
 ```yaml
 output-options:
   include-tags:
     - dss
+```
+
+The SCD OpenAPI document defines both DSS discovery endpoints and USS-to-USS
+detail endpoints. Its config intentionally includes both groups:
+
+```yaml
+output-options:
+  include-tags:
+    - dss
+    - p2p_utm
 ```
 
 ### Response Name Collisions

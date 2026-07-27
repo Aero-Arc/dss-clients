@@ -8,3 +8,4 @@ output-options:
   response-type-suffix: ClientResponse
   include-tags:
     - dss
+    - p2p_utm
